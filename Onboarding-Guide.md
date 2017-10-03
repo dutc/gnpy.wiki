@@ -147,3 +147,46 @@ References:
 - PEP 8 Style Guide for Python https://www.python.org/dev/peps/pep-0008/
 - PEP 257 Docstring Conventions https://www.python.org/dev/peps/pep-0257/
 - Beyond PEP-8: https://www.youtube.com/watch?v=wf-BqAjZb8M
+
+Code Quality: Code Complexity
+-----------------------------
+
+Our goal is to produce software that can be understood by a sufficiently motivated optical engineer with a reasonable code background.
+
+We will make use of Python, numpy, and other language and library features insofar as they allow us to accomplish our goal. We will allow use of features or mechanisms that would not be immediately understandable to our audience, only with adequate provision of testing and documentation, and only in cases where this complexity is well-circumscribed.
+
+Testing
+-------
+
+The intention of testing is to help developers produce robust code within a "tight" iteration cycle.
+
+It is through automated testing that new code contributors can be confident in their work.
+
+We will adopt the following forms of testing:
+- `doctests` for "explanatory" testing
+- `pytest` for full-scale "unit" and "integration" testing
+- TODO: custom tests for "validation"
+
+Further guidelines will be available via the code-review process and will be detailed here.
+
+Reference:
+- doctest https://docs.python.org/3/library/doctest.html
+- pytest https://docs.pytest.org/en/latest/
+
+Continuous Integration: We will use Travis-CI for continuous integration. Commits that "break the build" will be the responsibility of the author to resolve.
+
+Documentation
+-------------
+
+We will adopt Sphinx for documentation: http://www.sphinx-doc.org/en/stable/
+
+We will provide three forms of documentation:
+- adhoc text or Sphinx-structured text in function, class, and module `docstrings` for API-level documentation
+- Sphinx-structured text in a docs/ folder in the repository for supplementary (theoretical, architectural, or non-specific-code-related) documentation
+- pages in the Github wiki (such as this one)
+
+Further guidelines will be available via the code-review process and will be detailed here.
+
+Reference:
+- Sphinx http://www.sphinx-doc.org/en/stable/
+- Documenting Your Project Using Sphinx https://pythonhosted.org/an_example_pypi_project/sphinx.html
