@@ -190,3 +190,10 @@ Further guidelines will be available via the code-review process and will be det
 Reference:
 - Sphinx http://www.sphinx-doc.org/en/stable/
 - Documenting Your Project Using Sphinx https://pythonhosted.org/an_example_pypi_project/sphinx.html
+
+Issue Tracking
+--------------
+
+We will use Github issues for issue tracking. Pull requests must reference relevant Github issues in commit messages. We will not use Github for milestone or overall progress tracking.
+
+Milestone and overall progress information will be tracked and reported as part of TIP member documentation.
